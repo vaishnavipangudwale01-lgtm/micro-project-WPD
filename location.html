@@ -1,0 +1,122 @@
+<html>
+
+<head>
+    <title>Loction</title>
+</head>
+<style>
+    body {
+        background-image: linear-gradient(135deg, #d8d8d8 0%, #f3f2f0 100%);
+        color: aliceblue;
+
+    }
+
+    .header {
+
+        width: 95%;
+        height: auto;
+        margin: auto;
+        background-color: rgba(6, 5, 5, 0.847);
+        border-radius: 5px;
+        transition: all 0.3s ease;
+        color: aliceblue;
+        text-align: center;
+
+    }
+
+    .header:hover {
+        transform: scale(1.03);
+        box-shadow: 5px 5px 5px rgb(197, 197, 197);
+    }
+
+    .main {
+        display: flex;
+        gap:    10px;
+        height: 700px;
+
+    }
+
+    .left {
+        width: 50%;
+
+    }
+
+    .right {
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+        gap: 10px;
+        width: 50%;
+        color: rgb(39, 39, 39);
+     
+
+    }
+
+    .poster {
+        height: 100%;  
+        transition: all 0.2s ease;
+    }
+    .poster:hover{
+        transform: scale(1.02);
+        background-color: rgba(223, 223, 235, 0.6);
+        box-shadow: 0px 0px 5px rgba(4, 4, 4, 0.858);
+    }
+
+    iframe {
+        width: 100%;
+        border: 2px solid black;
+        border-radius: 20px;
+        transition: all 0.3s ease;
+    }
+    iframe:hover{
+        transform: scale(1.01);
+        box-shadow: 2px 2px 2px black;
+    }
+
+    .video {
+
+        height: 100%;
+    }
+
+    .text {
+        height: 100%;
+
+    }
+
+   .statement {
+        height:100%;
+          transition: all 0.2s ease;
+
+    }
+    .statement:hover{
+        transform: scale(1.03);
+        background-color: rgba(226, 226, 237, 0.57);
+        box-shadow: 0px 0px 5px rgba(4, 4, 4, 0.858);
+    }
+
+</style>
+
+<body><br>
+    <div class="header">
+        <h1> Location</h1>
+    </div>
+    <div class="main">
+        <div class="left">
+            <iframe style="width: 100%; height: 100%;"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d724574.7270099137!2d11.276552578124988!3d41.90213500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f614752aef0cb%3A0x6c52bef2cbef5d9c!2sAnantara%20Palazzo%20Naiadi%20Rome%20Hotel!5e1!3m2!1sen!2sin!4v1774494536727!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <div class="right">
+             <iframe src="Dream_destination.html" class="text" width="500px" height="100%"></iframe>
+            <iframe src="Time_to_travel.html" class="video" width="100%" width="100%"></iframe>
+           
+        </div>
+
+    </div>
+</body>
+
+</html>
+
+
+
